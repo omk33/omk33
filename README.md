@@ -5,6 +5,6 @@
 I'm an ML researcher at CMU interested in looped transformers and megakernels.
 
 Right now, my research focuses on analyzing representations learned by looped transformers using dynamical systems.\
-I'm also working on writing kernels with and contributing to ThunderKittens (https://github.com/HazyResearch/ThunderKittens)!
+I'm also working on writing kernels with and contributing to Triton ([https://github.com/HazyResearch/ThunderKittens](https://github.com/triton-lang/triton))!
 
 Outside research, I'm an ML engineer working on LLM inference optimization.
