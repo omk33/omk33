@@ -5,6 +5,6 @@
 I'm an ML researcher at CMU interested in looped transformers and GPU kernel programming.
 
 Right now, my research focuses on analyzing representations learned by looped transformers using dynamical systems.\
-I'm also working on writing kernels with Triton/CuTe DSL and contributing to Liger Kernel ([https://github.com/linkedin/Liger-Kernel](over here))!
+I'm also working on writing kernels with Triton/CuTe DSL and contributing to Liger Kernel ([https://github.com/linkedin/Liger-Kernel](here))!
 
 Outside research, I'm an ML systems engineer working on LLM inference optimization.
